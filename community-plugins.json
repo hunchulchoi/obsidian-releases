@@ -29503,5 +29503,13 @@
     "author": "Frankie18581",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Translate selected text, full documents, or use a sidebar panel with AI-powered streaming translation via DeepSeek.",
     "repo": "frankie18581/obsidian-deepseek-translator"
+  },
+  {
+    "id": "lns-directories",
+    "name": "LNS Directories",
+    "author": "hunchulchoi",
+    "description": "This plugin has not been manually reviewed by Obsidian staff. Link external files and folders into your vault with symbolic links (ln -s). Desktop only.",
+    "repo": "hunchulchoi/lns_directories",
+    "branch": "main"
   }
 ]
